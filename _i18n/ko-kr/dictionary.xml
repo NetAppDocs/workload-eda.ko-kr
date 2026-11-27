@@ -687,7 +687,6 @@
   <block id="91b5f8f96066d41fb5057458a69d5f81" category="list-text"><block ref="91b5f8f96066d41fb5057458a69d5f81" category="inline-link-macro-rx"></block></block>
   <block id="7c7708c4a86b73bb59e5e08ced5293bf" category="doc">EDA용 Workload Factory에서 지연 시간 문제 분석</block>
   <block id="ed960c97b9cba50c54da4a4beb0cddea" category="paragraph">지연 시간 이벤트를 보고 분석하려면 먼저 <block ref="1a49b94c8c033bb71bcc3614a6b897ae" category="inline-link-macro-rx"></block>이(가) 있어야 합니다.</block>
-  <block id="d5f97a1cb8e0382743f28559f0c6ace7" category="list-text">잠재적 근본 원인 설명</block>
   <block id="0a3d11a9c21fb1f2a4dc021dc4a83aad" category="list-text">권장 해결 단계</block>
   <block id="f6da12ee5ed910433c51d88e2e61a406" category="paragraph">지연 시간 문제를 분석할 때 다음 권장 사항을 고려하십시오.</block>
   <block id="9a573596af789d1f770a6210c953bdc7" category="list-text"><block ref="9a573596af789d1f770a6210c953bdc7" category="inline-link-macro-rx"></block></block>
@@ -931,7 +930,6 @@
   <block id="939c818555e5fa65655d447cc97817ae" category="section-title">지연 시간이 임계값 이상인 볼륨 보기</block>
   <block id="3cd32cbc73706e6bc220ece19622d604" category="list-text">지연 시간 분석 패널은 지연 시간 차트와 시간 범위 및 유형 제어 기능을 포함하여 침해 상황을 빠르게 확인할 수 있도록 해줍니다. *전체 분석 보기*를 선택하면 기본 분석, AI 분석(선택 사항) 및 추가 차트를 포함한 자세한 지연 시간 분석 페이지가 열립니다. 자세한 내용은 <block ref="6ebd25eb4c135c18dd20612e63ec5166" category="inline-link-macro-rx"></block>을 참조하십시오.</block>
   <block id="0665519f24690502dfcb8f5913d6b056" category="paragraph">*심각도* 열에서 지연 이벤트를 선택하면 해당 이벤트에 대한 지연 분석 패널이 열립니다. 패널에는 지연 이벤트에 대한 다양한 보기를 제공하는 탭이 포함되어 있습니다.</block>
-  <block id="0f76eb72044a145a7b1eb778e6653a96" category="list-text">*기본*: 자동 분석 결과를 보여줍니다. 파일 시스템에 연결된 경우 구성 요소별 분석 결과를 표시하고 지연을 유발하는 요소를 보여줍니다. 연결이 없는 경우 연결을 추가하라는 메시지가 표시됩니다. 영향을 받는 볼륨에 대한 CloudWatch 메트릭의 대화형 지연 시간 그래프가 표시됩니다. 이벤트 발생 원인에 따라 읽기 또는 쓰기 메트릭이 표시됩니다. 다양한 시간 범위를 선택하고 필터를 사용하여 전체, 읽기, 쓰기 또는 메타데이터 작업을 볼 수 있습니다.</block>
   <block id="56dacd4284bdced92c0b004472a11758" category="list-text">*AI 분석*: 보다 심층적인 조사를 통해 구체적인 근본 원인과 잠재적인 해결 방안을 제시합니다.</block>
   <block id="633009349fd0d4ddd69254b14ddb614b" category="list-text">*상세 지연 시간 분석*: 영향을 받는 볼륨에 대한 CloudWatch 메트릭의 대화형 그래프를 표시합니다. 이 그래프는 시간 경과에 따른 지연 시간, IOPS 및 처리량을 보여줍니다. 이벤트 발생 원인에 따라 읽기 또는 쓰기 메트릭이 표시됩니다. 다양한 시간 범위를 선택하고 필터를 사용하여 전체, 읽기, 쓰기 또는 메타데이터 작업을 볼 수 있습니다.</block>
   <block id="b40f6683a1eb1ae3afa3737db2b06397" category="list-text">*기본* 탭을 검토하세요. 링크가 연결되어 있으면 구성 요소 분석을 열어 지연 원인을 확인하세요. 링크가 연결되어 있지 않으면 구성 요소를 분석할 수 있도록 링크를 연결하라는 메시지를 선택하세요.</block>
@@ -1163,4 +1161,24 @@
   <block id="38e979158d55ae25a36aba4d97b0a8b4" category="list-text">성장 추세를 바탕으로 미래 용량 수요를 계획하십시오.</block>
   <block id="2814ccd9bf1ef1faffa5931e29ee7f74" category="list-text">자동화 시도 실패 문제 해결</block>
   <block id="7dc50386b3284326e1114e4e7f4eb3fd" category="section-title">2026년 11월 1일</block>
+  <block id="d27242d4c09d8c87514da12ce13686cf" category="doc">자동 AI 분석을 위한 볼륨 추적</block>
+  <block id="68eb2bcf977ad1777848c2763968bf76" category="paragraph">지연 문제가 감지되면 볼륨을 자동 AI 분석 대상으로 지정할 수 있습니다. 분석 결과는 72시간 동안 저장되며 알림 이메일에 포함되므로 직접 분석을 실행하지 않고도 원인을 확인할 수 있습니다.</block>
+  <block id="7c957c99db335692d391818317e98469" category="section-title">AI 분석의 근본 원인에 대한 더 명확한 설명</block>
+  <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">AI 분석을 활용하여 지연 현상의 원인을 더 명확하게 파악하십시오. 이 분석은 FlexCache, 용량 풀, 파일 시스템 관련 문제뿐만 아니라 처리량 및 IOPS 제한, 높은 SSD 사용량, 쓰기 포화 상태, 동일한 리소스를 사용하는 다른 볼륨과 관련된 문제도 점검합니다.</block>
+  <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">지연 시간 분석 결과는 72시간 동안 보관됩니다</block>
+  <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">이제 지연 시간 분석 결과를 인터페이스에서 24시간이 아닌 72시간 동안 확인할 수 있으므로 볼륨에 대한 이전 분석 결과를 검토할 수 있습니다.</block>
+  <block id="764f20ec2dd6a78505eaec1ab08fa0fb" category="section-title">DP 볼륨에 대한 지연 시간 분석</block>
+  <block id="45d5d8eb50bda01c3e493da6cbdf9431" category="paragraph">데이터 보호(DP) 볼륨의 경우 기본 지연 시간 분석에서 구성 요소별 분석 결과를 확인할 수 없습니다.</block>
+  <block id="c30b2280622d8f52334fe836e0543dd5" category="list-text">*기본*: 자동 분석 결과를 보여줍니다. 파일 시스템에 연결된 경우 구성 요소별 분석 결과를 표시하고 지연을 유발하는 구성 요소를 보여줍니다. 연결이 없는 경우 연결을 추가하라는 메시지가 표시됩니다. 데이터 보호(DP) 볼륨의 경우 구성 요소별 분석은 제공되지 않습니다. 영향을 받는 볼륨에 대한 CloudWatch 메트릭의 대화형 지연 시간 그래프가 표시됩니다. 이벤트를 트리거한 알람에 따라 읽기 또는 쓰기 메트릭이 표시됩니다. 다양한 시간 범위를 선택하고 필터를 사용하여 전체, 읽기, 쓰기 또는 메타데이터 작업을 볼 수 있습니다.</block>
+  <block id="c6c30df2997883eea8c8f301f7a599ac" category="list-text">FlexCache, 용량 풀, 파일 시스템 원인, 처리량 및 IOPS 제한, 높은 SSD 사용량, 쓰기 포화 상태, 동일한 리소스를 사용하는 다른 볼륨 등을 확인하는 잠재적인 근본 원인 설명입니다.</block>
+  <block id="f28679041ebdc639726306886c3536d4" category="section-title">자동 분석을 위한 볼륨 추적</block>
+  <block id="5cc00eaaa4ee3f52f70cedfb04df2a66" category="paragraph">추적된 볼륨은 지연 이벤트가 감지되면 자동으로 AI 분석이 수행되므로 분석을 시작하지 않고도 원인을 검토할 수 있습니다.</block>
+  <block id="be8385142d03432caa2702e8fa2ff77d" category="list-text">볼륨을 추적하려면 하나 이상의 볼륨을 선택하고 추적 대상으로 표시하십시오. 추적을 중지하려면 선택을 해제하십시오.</block>
+  <block id="2d589364448aa47e5d0c3915699388c3" category="list-text">추적된 볼륨은 AI 분석 지표 옆에 추적 지표를 표시합니다. 테이블을 필터링하여 추적된 볼륨만 표시할 수 있습니다.</block>
+  <block id="65263ccaebb6988b3467ecddae578d0d" category="list-text">분석 결과는 수동 분석을 포함하여 72시간 동안 보관됩니다. 자동 분석 결과는 타임스탬프와 함께 오른쪽 패널의 *AI 분석* 섹션과 상세 분석 페이지에 표시됩니다.</block>
+  <block id="6729823054470da17caf1edccc7bd348" category="list-text">자동 분석은 새로운 지연 이벤트가 발생하거나 마지막 분석 후 24시간이 경과했을 때만 다시 실행됩니다.</block>
+  <block id="0ce9ecf0ee56adb4193e9b9818ce529c" category="list-text">수동으로 분석을 실행하면 현재 결과를 대체합니다.</block>
+  <block id="9d421cf9cf97c7b1555ec3673f553a82" category="list-text">추적 대상 볼륨은 30일 후 자동으로 선택 해제됩니다.</block>
+  <block id="c555be87e5b227321ac7fe2dedfa27aa" category="list-text">알림 이메일에는 자동 분석 결과가 포함되어 있습니다.</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026년 11월 26일</block>
 </blocks>
